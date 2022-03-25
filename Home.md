@@ -6,4 +6,6 @@
 
 - [Bot Commands](https://github.com/Cenastor/YouNowDiscordBot/wiki/Commands)
 
+- [Licensing](https://github.com/Cenastor/YouNowDiscordBot/blob/main/LICENSE)
+
 
