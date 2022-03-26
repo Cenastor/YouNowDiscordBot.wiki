@@ -53,15 +53,15 @@
 
 `/suggest <suggestion>` send a suggestion.
 
-`/setsuggestion #channel` - set your suggestion channel. 
+`/set-suggestion #channel` - set your suggestion channel. 
 
 </details>
 
 <details markdown='1'><summary>Tickets</summary>
 
-`/setsupportrole @role`- sets your servers support role. 
+`/support-role @role`- sets your servers support role. 
 
-`/setticketcat #category` - sets the categort tickets are created in.
+`/ticket-category #category` - sets the categort tickets are created in.
 
 `!setup-tickets` - this will setup a role and category for your ticket system you will have to make sure the roles and categorys are wher you want them.
 
@@ -73,17 +73,17 @@
 
 <details markdown='1'><summary>YouNow</summary>
 
-`!updateusername` - Updates your user name on younow.
+`/update-username` - Updates your user name on younow.
 
-`!resetlink` - resets your link with younow and the bot.
+`!reset-link` - resets your link with younow and the bot.
 
-`/getcode YouNow Username` - get the code needed to start linking your account.
+`/get-code YouNow Username` - get the code needed to start linking your account.
 
 `!link` - Checks for your linking code on your profile if there it links your account with the bot.
 
 `!profile` - Brings up your younow profile on discord.
 
-`/search YouNow Username` - search another users profile on discord.
+`/search younowusername Username` - search another users profile on discord.
 
 `!getsub` - Gets the sub role for the server if avaliable.
 
@@ -112,8 +112,6 @@
 `!cat` - random cat image.
 
 `!dog` - random do image.
-
-`!fact` - random fact.
 
 `!animal` - random infomation about a animal with picture.
 
