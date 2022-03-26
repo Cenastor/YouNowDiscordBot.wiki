@@ -89,6 +89,9 @@
 
 **(Premium/Partners communitys dont need !getsub once setup and accounts are linked the role will be given automatic)**
 
+`/trending-users` - Gets top trending users from younow.
+
+`/trending-tags` - Gets top trending tags from younow.
 </details>
 
 
