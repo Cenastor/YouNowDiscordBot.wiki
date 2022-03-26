@@ -27,4 +27,4 @@ Some small things ive channged and/or updated may not be listed here mostly beca
   
 ## **Issues**
 * `!getsub` - Still currently bugged where non-subbed use crashes the bot. [Issue #1](https://github.com/Cenastor/YouNowDiscordBot/issues/1)
-* `/dis-search` -  sometimes returns json errors instead of error msg I have set. [Issue #1](https://github.com/Cenastor/YouNowDiscordBot/issues/6)
+* `/dis-search` -  sometimes returns json errors instead of error msg I have set. [Issue #6](https://github.com/Cenastor/YouNowDiscordBot/issues/6)
