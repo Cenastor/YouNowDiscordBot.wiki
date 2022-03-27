@@ -1,3 +1,24 @@
+<details markdown='1'><summary>YouNowBot Update 2.1.4.03/2.1.4.04 (minor)</summary>
+
+### Please Note! 
+Not all comments are logged in the changelog just for the simple fact they are such a small change like a spelling error or a miss placed action please keep this in mind when comparing the changelog to comments in the repository.
+ 
+## **New Commands/Features**
+ * `/info` - returns current information set in botsettins.json on github
+## **Changes**
+ * **Embeds Changed**
+   * added version number to `!support`.
+   * `/server` server icon is now the author icon and not at bottom of embed. (probley going to change later) 
+   * added more informationton `!link` log. 
+ * **Commands Changed** 
+   * (on chat command) chat income changed to allow me to set the max recieved.
+   * `!support` now pulls information from file on host this allows for easer updating and reading aslo shows bot version number in footer of embed. 
+## **Open Issues**
+ * `!getsub` - [Issue #1](https://github.com/Cenastor/YouNowDiscordBot/issues/1) and [Issue #7](https://github.com/Cenastor/YouNowDiscordBot/issues/7) 
+ * `/dis-search` -  sometimes returns json errors instead of error msg I have set. [Issue #6](https://github.com/Cenastor/YouNowDiscordBot/issues/6)
+
+</details>
+
 <details markdown='1'><summary>YouNowBot Update 2.1.4.02 (minor)</summary>
 
 Not much to add this update 2 new commands and some small fixes.
@@ -29,7 +50,7 @@ Some small things ive channged and/or updated may not be listed here mostly beca
 * `/dis-search` -  sometimes returns json errors instead of error msg I have set. [Issue #6](https://github.com/Cenastor/YouNowDiscordBot/issues/6)
 
 </details>
-<details markdown='1'><summary>YouNowBot Update 2.1.4.00</summary>
+<details markdown='1'><summary>YouNowBot Update 2.1.4.00 (major)</summary>
 
 --------------------------------------
 Some small things ive channged and/or updated may not be listed here mostly because I forgot about it.
