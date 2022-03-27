@@ -1,3 +1,22 @@
+<details markdown='1'><summary>YouNowBot Update 2.1.4.01 (minor)</summary>
+
+--------------------------------------
+Some small things ive channged and/or updated may not be listed here mostly because I forgot about it.
+--------------------------------------
+## **Done**
+* `/say #channel message` - Send a msg with the bot to a mentioned channel
+* `/edit-text messageID <New Message>` - Edits a plan message sent by the bot.
+* Changed some commands to allow for easer commands search.
+  * `/pann` -> `/ping-announce`
+  * `/ann` -> `/announce`
+## **Command Changes**
+* `/ping-announce` - Has been set to require premium while `/announce` is still free for all.
+* `/edit-text` - Has been added to the list of premium commands.
+## **Open Issues**
+* `!getsub` - Still currently bugged where non-subbed use crashes the bot. [Issue #1](https://github.com/Cenastor/YouNowDiscordBot/issues/1)
+* `/dis-search` -  sometimes returns json errors instead of error msg I have set. [Issue #6](https://github.com/Cenastor/YouNowDiscordBot/issues/6)
+
+</details>
 <details markdown='1'><summary>YouNowBot Update 2.1.4.00</summary>
 
 --------------------------------------
