@@ -75,6 +75,8 @@
 
 `/update-username` - Updates your user name on younow.
 
+`/set-username` - sets your discord nickname to your younow username.
+
 `!reset-link` - resets your link with younow and the bot.
 
 `/get-code YouNow Username` - get the code needed to start linking your account.
@@ -122,6 +124,8 @@
 `!random-joke` - random joke.
 
 `!dad-joke` - dad jokes.
+
+`/username-set @ping`- set users discord nickname to there younow username
 
 ### Get [Premium by subscribeing to Cenastor](https://younow.com/Cenastor) on YouNow! 
 
