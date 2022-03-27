@@ -1,3 +1,15 @@
+<details markdown='1'><summary>YouNowBot Update 2.1.4.02 (minor)</summary>
+
+Not much to add this update 2 new commands and some small fixes.
+--------------------------------------
+## **New**
+* `/set-username` - Sets your discord nickname to your younow username.
+* `/username-set @ping` - server staff can set a users nick name to there younow username. (premium command)
+## **Open Issues**
+* `!getsub` - Still currently bugged where non-subbed use crashes the bot. [Issue #1](https://github.com/Cenastor/YouNowDiscordBot/issues/1)
+* `/dis-search` -  sometimes returns json errors instead of error msg I have set. [Issue #6](https://github.com/Cenastor/YouNowDiscordBot/issues/6)
+
+</details>
 <details markdown='1'><summary>YouNowBot Update 2.1.4.01 (minor)</summary>
 
 --------------------------------------
