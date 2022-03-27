@@ -1,0 +1,2 @@
+### Please Note:
+Not all comments are logged in the changelog just for the simple fact they are such a small change like a spelling error or a miss placed action please keep this in mind when comparing the changelog to comments in the repository.
