@@ -1,3 +1,25 @@
+<details markdown='1'><summary>YouNowBot Update 2.1.4.05 (minor)</summary>
+
+## **New Commands/Features**
+ * `/qr-create` - creates a QR code and returns the image this is a premium command.
+ * `!random-quote` - Returns a random quote requires premium.
+ * added ability for myself to disable `!getsub` and `!setsub` more commands will be added these were first seeing as `!getsub` currently crashes the bot if you are not subbed to the channel you are trying to recieve the role for.
+ * `/member-data` `/server-data` and `/global-data` are now set to Bot staff to better assist with setting up and trouble shooting issues. (Bot staff will not need permissions in the server to see informtion)
+## **Changes** 
+ * **Commands Changed** 
+   * `!resetlink` -> `!link-reset`
+   * `/set*` commmands have a - to easer tell them apart.
+   * `/edit-text` now shows Old and New msg in private embed.
+## **Fixed Issues**
+   * `/dis-search` command should no longer with json errors for a non linked user. if you get a error please screen and make a ticket. [Open Issue](https://github.com/Cenastor/YouNowDiscordBot/issues)
+## **Open Issues**
+ * `!getsub` - Still currently bugged where non-subbed use crashes the bot. [Issue #1](https://github.com/Cenastor/YouNowDiscordBot/issues/1)
+## **Closed Issues**
+ * `/dis-search` -  sometimes returns json errors instead of error msg I have set. [Issue #6](https://github.com/Cenastor/YouNowDiscordBot/issues/6)
+ * `/balance` - returns NaN and null as balances please reset your economy data. [Issue #8](https://github.com/Cenastor/YouNowDiscordBot/issues/8)
+
+</details>
+
 <details markdown='1'><summary>YouNowBot Update 2.1.4.03/2.1.4.04 (minor)</summary>
 
 ### Please Note! 
