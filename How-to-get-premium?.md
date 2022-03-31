@@ -1,0 +1,2 @@
+Obtaining premium status with the bot is easy just subscribe to [Cenastor](https://younow.com/Cenastor) on younow.
+Then go into any server the bot is in and run `!get-premium` this will give you premium status with the bot in any server. 
